@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import "tailwindcss";
+@import "tailwindcss/utilities";
+html {
+  scroll-behavior: smooth;
+}
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: white;
+}
+@theme {
+    --color-primary: #171B1A;          /* indigo-600 এর মতো */
+    --color-secondary: #121414;        /* emerald-500 এর মতো */
+    --color-accent: #F5BD4D;
+    
+    --gradient-primary: linear-gradient(135deg, #F5BD4D 0%, #F89222 100%);
+  
+}
+.portfolio-active {
+    @apply border-b-2 border-accent text-accent;
+}
+@layer utilities {
+  .bg-gradient-primary {
+    background-image: var(--gradient-primary);
+  }
+    .btn-outline-primary {
+        border: 2px solid var(--color-accent);
+        background-color: transparent;
+    }
+}
+.gradient-btn:hover {
+  color: white;
+  border-color: transparent;
+  background: linear-gradient(135deg, #F5BD4D 0%, #F89222 100%);
+}
+.gradient-fill-btn {
+  background: linear-gradient(135deg, #F5BD4D 0%, #F89222 100%);
+}
+
+.gradient-fill-btn:hover {
+  background: linear-gradient(135deg, #e5aa3f 0%, #e67f12 100%);
+}
+
+

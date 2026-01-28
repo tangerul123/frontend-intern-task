@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website Frontend Intern Assignment</title>
+  <!-- Css file here -->
+  <link rel="stylesheet" href="./src/output.css" />
+</head>
+
+<body class="bg-primary h-min-screen">
+  <!-- Header Section -->
+  <header class="bg-secondary sticky top-0  z-50 shadow-md" id="home">
+    <div
+      class="  md:w-10/12  md:mx-auto flex  items-center md:items-center justify-between md:justify-start py-4 md:py-6 px-2 md:px-8">
+      <div class="grid grid-cols-12 gap-5 w-full items-center">
+        <div class="  logo md:text-left col-span-4 border-r-2 border-[#353535] pr-1">
+          <a href="#">
+            <img src="./assets/img/logo.png" alt="Logo">
+            <h1 class="text-white  text-[16px] md:text-[18px]  ">UI/UX designer</h1>
+          </a>
+        </div>
+        <div class="col-span-8 flex justify-between">
+          <div class="header-icon flex items-center space-x-2">
+            <a class="  " href="#">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor"
+                class="size-10 text-white bg-gradient-primary p-2 rounded-[20%] hover:bg-[#4a4a4a] transition duration-300 ">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
+              </svg>
+            </a>
+            <a class="text-white text-[18px] md:text-[24px] font-bold" href="#"> Home</a>
+          </div>
+          <div class="hidden md:block">
+            <button
+              class="   gradient-btn mt-1 px-8 py-3 rounded-full  font-bold text-[16px] text-[#F89222] border border-[#F89222] transition-all duration-300 ">
+              Talk To Me
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- Main Content Section -->
+  <main>
+
+    <!-- Hero section -->
+
+    <section class=" hero-section " id="about">
+      <div class=" grid grid-cols-12 gap-0 w-full ">
+        <aside
+          class="  side-menu col-span-2 md:col-span-1 lg:col-span-1 bg-secondary  flex flex-col items-center  py-8 px-4 md:px-6">
+          <!-- Sidebar Navigation -->
+          <nav class="flex flex-col items-center space-y-8 md:space-y-10 flex-1">
+            <a href="#home"
+              class="sidebar-icon flex items-center space-x-0 md:space-x-4 fill-[#646464] hover:fill-accent w-full justify-center md:justify-start">
+              <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="512" height="512" x="0" y="0" viewBox="0 0 511 511.999" xml:space="preserve"
+                class="sidebar-home-icon size-10">
+                <g>
+                  <path
+                    d="M498.7 222.695c-.016-.011-.028-.027-.04-.039L289.805 13.81C280.902 4.902 269.066 0 256.477 0c-12.59 0-24.426 4.902-33.332 13.809L14.398 222.55c-.07.07-.144.144-.21.215-18.282 18.386-18.25 48.218.09 66.558 8.378 8.383 19.44 13.235 31.273 13.746.484.047.969.07 1.457.07h8.32v153.696c0 30.418 24.75 55.164 55.168 55.164h81.711c8.285 0 15-6.719 15-15V376.5c0-13.879 11.293-25.168 25.172-25.168h48.195c13.88 0 25.168 11.29 25.168 25.168V497c0 8.281 6.715 15 15 15h81.711c30.422 0 55.168-24.746 55.168-55.164V303.14h7.719c12.586 0 24.422-4.903 33.332-13.813 18.36-18.367 18.367-48.254.027-66.633zm-21.243 45.422a17.03 17.03 0 0 1-12.117 5.024H442.62c-8.285 0-15 6.714-15 15v168.695c0 13.875-11.289 25.164-25.168 25.164h-66.71V376.5c0-30.418-24.747-55.168-55.169-55.168H232.38c-30.422 0-55.172 24.75-55.172 55.168V482h-66.71c-13.876 0-25.169-11.29-25.169-25.164V288.14c0-8.286-6.715-15-15-15H48a13.9 13.9 0 0 0-.703-.032c-4.469-.078-8.66-1.851-11.8-4.996-6.68-6.68-6.68-17.55 0-24.234.003 0 .003-.004.007-.008l.012-.012L244.363 35.02A17.003 17.003 0 0 1 256.477 30c4.574 0 8.875 1.781 12.113 5.02l208.8 208.796.098.094c6.645 6.692 6.633 17.54-.031 24.207zm0 0"
+                    opacity="1" data-original="#000000" class=""></path>
+                </g>
+              </svg>
+            </a>
+            <a href="#about"
+              class="sidebar-icon flex items-center fill-[#646464] hover:fill-accent  space-x-0 md:space-x-4 w-full justify-center md:justify-start">
+              <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="40" height="40" x="0" y="0" viewBox="0 0 512 512" class="svg-background">
+                <g>
+                  <path
+                    d="M256 0c-74.439 0-135 60.561-135 135s60.561 135 135 135 135-60.561 135-135S330.439 0 256 0zm0 240c-57.897 0-105-47.103-105-105S198.103 30 256 30s105 47.103 105 105-47.103 105-105 105zM423.966 358.195C387.006 320.667 338.009 300 286 300h-60c-52.008 0-101.006 20.667-137.966 58.195C51.255 395.539 31 444.833 31 497c0 8.284 6.716 15 15 15h420c8.284 0 15-6.716 15-15 0-52.167-20.255-101.461-57.034-138.805zM61.66 482c7.515-85.086 78.351-152 164.34-152h60c85.989 0 156.825 66.914 164.34 152H61.66z"
+                    opacity="1" data-original="#000000" class=""></path>
+                </g>
+              </svg>
+            </a>
+            <a href="#resume"
+              class="sidebar-icon flex items-center fill-[#646464] hover:fill-accent space-x-0 md:space-x-4 w-full justify-center md:justify-start">
+              <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="40" height="40" x="0" y="0" viewBox="0 0 95604 95604" xml:space="preserve" fill-rule="evenodd"
+                class="svg-background">
+                <g>
+                  <path fill-rule="nonzero"
+                    d="M27561 16616v-5636c0-819 166-1606 466-2328 310-744 764-1415 1326-1978l9-9 7-7c562-560 1232-1013 1974-1322 722-300 1509-466 2328-466h28262c820 0 1606 166 2328 466 742 309 1412 762 1974 1322l7 7 9 9c562 563 1016 1234 1326 1978 300 722 466 1509 466 2328v5635h-2189v-5635c0-529-105-1033-295-1490-199-478-490-909-850-1271l-5-4-4-5c-363-362-797-655-1278-856-456-190-959-295-1489-295H33671c-529 0-1033 105-1490 295-480 201-914 494-1277 856l-4 5-5 4c-360 362-651 793-850 1272-190 456-295 960-295 1489v5636zm34804 0v-5636c0-65-11-122-30-168-21-51-53-99-94-140-41-40-89-73-140-94-46-19-103-30-168-30H33671c-65 0-122 11-169 30-50 21-98 54-139 94-41 41-73 89-94 140-19 46-30 103-30 168v5635h-2189v-5635c0-347 72-685 201-998 133-322 327-611 566-852l4-4c240-239 530-433 852-566 313-129 651-201 998-201h28262c347 0 685 72 998 201 322 133 611 327 852 566l4 4c239 241 433 530 566 852 129 313 201 651 201 998v5636z"
+                    opacity="1" data-original="#0f97ff" class=""></path>
+                  <path fill-rule="nonzero"
+                    d="M93008 48209v36371c0 1706-748 3254-1953 4372-1184 1099-2811 1782-4593 1782H9143c-1783 0-3410-682-4594-1781-1205-1118-1953-2666-1953-4373V48209h2190v36371c0 1075 479 2057 1251 2773 792 736 1892 1192 3106 1192h77319c1214 0 2313-457 3105-1192 772-717 1252-1699 1252-2773V48209z"
+                    opacity="1" data-original="#00305d" class=""></path>
+                  <path fill-rule="nonzero"
+                    d="M26761 21204v-2295c0-994 407-1898 1062-2553 654-655 1558-1061 2553-1061h1c995 0 1898 406 2553 1061s1061 1559 1061 2553v2295h-1459v-2295c0-592-243-1130-634-1521-390-391-929-634-1521-634h-1c-592 0-1131 243-1521 634-391 391-634 929-634 1521v2295z"
+                    opacity="1" data-original="#0f97ff" class=""></path>
+                  <g fill-rule="nonzero">
+                    <path
+                      d="m61616 21220-48-2296v-65l-3-6c0-972 404-1853 1051-2496 642-637 1526-1039 2491-1059h67l6-3h1c991 0 1882 403 2532 1053 651 651 1059 1553 1079 2547l48 2296-1454 29-48-2296c-12-601-260-1148-656-1544-386-386-915-626-1501-626h-1v-2h-45c-577 12-1107 254-1492 637-381 378-618 895-618 1464h-3v42l48 2296z"
+                      opacity="1" data-original="#0f97ff" class=""></path>
+                    <path
+                      d="M42807 58083h-8143l-151-43-30897-8714c-976-275-1909-717-2580-1389C398 47300 0 46486 0 45458V26787c0-1838 751-3507 1960-4717 1210-1209 2880-1960 4718-1960h82249c1838 0 3507 751 4717 1960 1209 1210 1960 2880 1960 4717v18671c0 1028-398 1842-1036 2479-672 672-1604 1115-2580 1389l-30896 8714-151 43h-8144v-2190h7856l30745-8670c646-183 1240-452 1622-834 243-243 395-549 395-931V26787c0-1233-505-2355-1319-3169s-1936-1319-3169-1319H6678c-1234 0-2356 505-3170 1319-813 814-1319 1936-1319 3169v18671c0 382 152 689 395 931 381 382 976 651 1622 834l30745 8670h7856z"
+                      opacity="1" data-original="#00305d" class=""></path>
+                    <path
+                      d="M42808 50518h11084v11941c0 2611-1618 4276-3688 4999-766 268-1588 402-2402 402-813 0-1635-134-2402-402-2070-723-3687-2388-3687-4999V50518zm8894 2190h-7800v9751c0 1523 972 2504 2217 2938 521 182 1098 274 1683 274s1162-92 1684-274c1244-434 2216-1416 2216-2938z"
+                      opacity="1" data-original="#0f97ff" class=""></path>
+                    <path
+                      d="M85507 62067c0-403 327-730 730-730s730 327 730 730v1950c0 403-327 730-730 730s-730-327-730-730zm0 5576c0-403 327-730 730-730s730 327 730 730v13551c0 1141-500 2176-1306 2924-792 735-1880 1192-3072 1192H70107c-403 0-730-327-730-730s327-730 730-730h12482c813 0 1549-306 2080-798 517-480 838-1138 838-1858z"
+                      opacity="1" data-original="#00305d" class=""></path>
+                  </g>
+                </g>
+              </svg>
+            </a>
+            <a href="#portfolio"
+              class="sidebar-icon flex items-center fill-[#646464] hover:fill-accent space-x-0 md:space-x-4 w-full justify-center md:justify-start">
+              <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="40" height="40" x="0" y="0" viewBox="0 0 401.523 401" style="enable-background:new 0 0 512 512"
+                xml:space="preserve" class="">
+                <g>
+                  <path
+                    d="M370.59 250.973c-5.524 0-10 4.476-10 10v88.789c-.02 16.562-13.438 29.984-30 30H50c-16.563-.016-29.98-13.438-30-30V89.172c.02-16.559 13.438-29.98 30-30h88.79c5.523 0 10-4.477 10-10 0-5.52-4.477-10-10-10H50c-27.602.031-49.969 22.398-50 50v260.594c.031 27.601 22.398 49.968 50 50h280.59c27.601-.032 49.969-22.399 50-50v-88.793c0-5.524-4.477-10-10-10zm0 0"
+                    opacity="1" data-original="#000000" class=""></path>
+                  <path
+                    d="M376.629 13.441c-17.574-17.574-46.067-17.574-63.64 0L134.581 191.848a9.997 9.997 0 0 0-2.566 4.402l-23.461 84.7a9.997 9.997 0 0 0 12.304 12.308l84.7-23.465a9.997 9.997 0 0 0 4.402-2.566l178.402-178.41c17.547-17.587 17.547-46.055 0-63.641zM156.37 198.348 302.383 52.332l47.09 47.09-146.016 146.016zm-9.406 18.875 37.62 37.625-52.038 14.418zM374.223 74.676 363.617 85.28l-47.094-47.094 10.61-10.605c9.762-9.762 25.59-9.762 35.351 0l11.739 11.734c9.746 9.774 9.746 25.59 0 35.36zm0 0"
+                    opacity="1" data-original="#000000" class=""></path>
+                </g>
+              </svg>
+            </a>
+            <a href="#contact"
+              class="sidebar-icon flex items-center fill-[#646464] hover:fill-accent space-x-0 md:space-x-4 w-full justify-center md:justify-start">
+              <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="40" height="40" x="0" y="0" viewBox="0 0 90 90" style="enable-background:new 0 0 512 512"
+                xml:space="preserve" class="">
+                <g>
+                  <path
+                    d="M32.991 24.801h46.908L54.275 44.923a3.427 3.427 0 0 1-1.775.691 3.49 3.49 0 0 1-1.787-.691L32.401 30.538a1.957 1.957 0 0 0-.654-.349 7.145 7.145 0 0 0 1.328-4.272 10.269 10.269 0 0 0-.084-1.116zM21.062 11.86c.059.01.156.047.367.145.417.198 1.08.708 1.729 1.419 1.307 1.424 2.613 3.581 3.291 5.005.021.042.043.088.063.135 1.924 3.301 2.754 5.826 2.779 7.41.027 1.591-.4 2.276-1.749 3.051l-3.48 2.006c-2.267 1.305-3.338 3.644-3.604 5.826-.267 2.183.126 4.304 1.097 5.981l8.59 14.805c.973 1.676 2.634 3.078 4.665 3.939 2.033.863 4.604 1.107 6.871-.195l3.48-2.002c1.348-.773 2.163-.789 3.532.025 1.373.816 3.156 2.787 5.072 6.09.027.049.053.09.084.137.898 1.295 2.121 3.492 2.711 5.332.293.914.408 1.74.371 2.197-.041.459-.051.412-.172.484l-2.648 1.518c-6.652 2.885-12.749 2.234-18.198-.592-5.459-2.838-10.204-7.963-13.512-13.98-.011-.012-.016-.027-.025-.035L15.13 48.073c-.012-.012-.017-.023-.027-.039-3.585-5.86-5.674-12.513-5.412-18.634.262-6.112 2.742-11.684 8.584-15.971l2.649-1.513c.061-.035.081-.062.138-.056zm.027-3.721c-.701-.011-1.416.136-2.059.509l-2.801 1.611c-.063.036-.121.073-.178.109C9.312 15.3 6.209 22.166 5.906 29.243c-.303 7.074 2.059 14.375 5.961 20.758l7.222 12.445-.017-.037c3.605 6.551 8.771 12.234 15.084 15.508 6.316 3.279 13.84 4.039 21.504.697.063-.027.127-.057.184-.092l2.805-1.611c1.297-.738 1.949-2.174 2.055-3.428.109-1.25-.146-2.467-.533-3.666-.758-2.371-2.08-4.674-3.172-6.254-2.063-3.549-4.055-6.012-6.357-7.389a7.251 7.251 0 0 0-7.377-.057l-3.48 2.006c-1.028.592-2.23.523-3.495-.012-1.259-.535-2.425-1.605-2.858-2.355l-8.59-14.804c-.434-.754-.789-2.292-.621-3.648.162-1.352.711-2.411 1.74-3.004l3.381-1.944c.088.453.344.864.715 1.14L48.37 47.884a7.193 7.193 0 0 0 4.023 1.539 2 2 0 0 0 .219 0 7.185 7.185 0 0 0 4.018-1.539L81.852 28.07v32.734c0 .498-.568 1.154-1.682 1.154H62.709a1.889 1.889 0 0 0-1.902 1.887c0 1.043.852 1.891 1.902 1.885H80.17c2.854 0 5.477-2.063 5.477-4.926V25.955c0-2.865-2.623-4.927-5.477-4.927H31.952c-.534-1.335-1.239-2.75-2.127-4.288-.831-1.73-2.179-4.017-3.866-5.856-.852-.932-1.771-1.758-2.92-2.292v.005a4.864 4.864 0 0 0-1.95-.458z"
+                    opacity="1" data-original="#000000" class=""></path>
+                </g>
+              </svg>
+            </a>
+          </nav>
+        </aside>
+        <!-- left hero -->
+        <div class="left-hero  col-span-10  lg:col-span-3 bg-black pb-4 md:pb-6 m-4 md:m-0 relative overflow-hidden">
+          <div class="relative rounded-xl overflow-hidden  shadow-white/40">
+            <!-- Main image -->
+            <img src="./assets/img/owner-imges.png" alt="Owner"
+              class=" w-full  h-auto object-cover transition-transform duration-500 hover:scale-105" />
+            <div
+              class="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent pointer-events-none">
+            </div>
+          </div>
+          <!-- Social icons row at the bottom -->
+          <div class="mt-6 md:mt-6 flex  justify-center  md:justify-center gap-4 md:gap-6">
+            <!-- Facebook -->
+            <a href="#" class=" bg-secondary  p-1 rounded-[50%] hover:border-blue-500 transition-colors duration-300">
+              <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" x="0"
+                y="0" viewBox="0 0 100 100" style="enable-background:new 0 0 512 512" xml:space="preserve"
+                class="w-8 h-8 md:w-9 md:h-9 rounded-full fill-white hover:fill-blue-500 transition-colors duration-300">
+                <g>
+                  <path
+                    d="M40.4 55.2h-9.9c-1.6 0-2.1-.6-2.1-2.1V41c0-1.6.6-2.1 2.1-2.1h9.9v-8.8c0-4 .7-7.8 2.7-11.3 2.1-3.6 5.1-6 8.9-7.4 2.5-.9 5-1.3 7.7-1.3h9.8c1.4 0 2 .6 2 2v11.4c0 1.4-.6 2-2 2-2.7 0-5.4 0-8.1.1-2.7 0-4.1 1.3-4.1 4.1-.1 3 0 5.9 0 9h11.6c1.6 0 2.2.6 2.2 2.2V53c0 1.6-.5 2.1-2.2 2.1H57.3v32.6c0 1.7-.5 2.3-2.3 2.3H42.5c-1.5 0-2.1-.6-2.1-2.1V55.2z"
+                    opacity="1" data-original="#000000" class="hovered-path"></path>
+                </g>
+              </svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="#" class="text-primary  hover:text-blue-600 transition-colors duration-300">
+              <svg class="w-8 h-8 md:w-10 md:h-10 rounded-full" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg>
+            </a>
+            <!-- Pinterest -->
+            <a href="#" class="text-primary hover:text-red-600 transition-colors duration-300">
+              <svg class="w-8 h-8 md:w-9 md:h-9 rounded-full" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 0c-6.627 0-12 5.373-12 12 0 5.016 3.066 9.309 7.438 11.141-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.719-.359-1.781c0-1.669.967-2.914 2.169-2.914 1.023 0 1.517.769 1.517 1.688 0 1.029-.655 2.568-.994 3.995-.283 1.194.598 2.169 1.776 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.216 0-2.359-.632-2.751-1.378 0 0-.599 2.282-.744 2.84-.282 1.084-1.064 2.456-1.549 3.235C9.584 23.815 10.77 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z" />
+              </svg>
+            </a>
+            <!-- Instagram -->
+            <a href="#" class="text-primary hover:text-pink-500 transition-colors duration-300">
+              <svg class="w-8 h-8 md:w-9 md:h-9 rounded-full " fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <!-- Twitter  -->
+            <a href="#" class="text-primary hover:text-sky-400 transition-colors duration-300">
+              <svg class="w-8 h-8 md:w-9 md:h-9 rounded-full" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <!-- right hero -->
+        <div class="right-hero col-span-11 lg:col-span-7 px-4 md:px-12 py-6 md:py-12  ">
+          <div class="  text-left">
+            <h1 class=" text-[16px] text-accent font-bold">INTRODUCTION</h1>
+            <h2 class=" text-[28px] md:text-[48px] text-white font-bold">I'm a Creative Developer & <br>
+              UI/UX Design Expert
+            </h2>
+            <p class="font-bold  text-[16px] mt-4 text-white ">
+              <span>24 years / Robert Smith / UK London</span>
+            </p>
+            <p class="mt-10 text-[14px] text-center md:text-left  md:text-[16px] font-medium ">
+              Prolific, full stack web developer with a passion for metrics and beating former <br>
+              "best-yets. Prototyped 25 new product features per year for Flexor, Inc. <br>
+              Decreased rework by 22% and costs by 15%. Consistently receive high <br>
+              user experience scores for all web development projects, including a <br>
+              55% increase for Flexor, Inc. Passionate about building world class web <br>
+              applications. One of my sites received a 2020 Webby for Best <br>
+              Navigation and Structure.
+            </p>
+          </div>
+          <div class="mt-10 text-center md:text-left ">
+            <button class="flex items-center btn bg-gradient-primary py-3 px-5 rounded-full gap-4"
+              type="button">Download CV <img class=" w-6 h-6 " src="./assets/img/dawnload-icon.png"
+                alt="download"></button>
+          </div>
+        </div>
+        <div
+          class="resize right-0 bottom-0 top-0 z-40 flex items-center justify-end pointer-events-none pr-4 md:pr-6 lg:pr-8">
+          <span
+            class="text-gray-500 text-xs md:text-sm tracking-widest uppercase font-medium whitespace-nowrap -rotate-90 origin-right  inline-block">
+            © design by themefisher developed by gethugothemes
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume section -->
+
+    <section class="resume-section pt-8 md:pt-20" id="resume">
+      <div class="w-9/12 mx-auto  ">
+        <div class="grid grid-cols-12 gap-0 w-full  ">
+          <div class=" md:col-span-4"></div>
+          <div class=" col-span-12 md:col-span-8">
+            <h2 class="text-[48px] font-bold">Resume</h2>
+            <!-- Work box resume 1 -->
+            <div class="work-box-1 mt-6">
+              <div class="flex items-center  mb-5 gap-3 text-[24px] font-bold">
+                <span><img src="./assets/img/resume-icon-1.png" alt="resume-icon-1"></span>
+                <h3> Education</h3>
+              </div>
+              <div class="flex gap-5 ">
+                <img src="./assets/img/resume-line-img.png" alt="resume-line-img">
+                <!-- Work content  -->
+                <div class="work-content">
+
+                  <div class="work-content-details-1">
+                    <div class="mt-3">
+                      <span
+                        class=" text-[14px] font-bold outline-2 rounded-sm py-1 px-2 outline-[#454948]">2016-2020</span>
+                    </div>
+                    <div class="mt-5 border border-[#454948] bg-secondary rounded-[10px] w-full p-5">
+                      <h4 class="text-accent text-[18px] font-bold">Harvard University</h4>
+                      <p class="text-[#8F8F8F] text-[12px] font-light  border-b pb-3 border-[#454948]">B.A. and M.S.,
+                        Computer Science</p>
+                      <p class="pt-4 pb-1 text-[16px] ">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab aut
+                        commodi earum <br>
+                        eligendi ipsum, laborum maiores mollitia, optio quam quis rerum totam voluptas.</p>
+                    </div>
+                  </div>
+
+                  <div class="work-content-details-2 mt-10">
+                    <div class="mt-3">
+                      <span
+                        class=" text-[14px] font-bold outline-2 rounded-sm py-1 px-2 outline-[#454948]">2014-2016</span>
+                    </div>
+                    <div class="mt-5 border border-[#454948] bg-secondary rounded-[10px] w-full p-5">
+                      <h4 class="text-accent text-[18px] font-bold">Helwan University</h4>
+                      <p class="text-[#8F8F8F] text-[12px] font-light  border-b pb-3 border-[#454948]">Bachelor Degree
+                      </p>
+                      <p class="pt-4 pb-1 text-[16px] ">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab aut
+                        commodi earum <br>
+                        eligendi ipsum, laborum maiores mollitia, optio quam quis rerum totam voluptas.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Work box resume 2 -->
+            <div class="work-box-2 mt-20">
+              <div class="flex items-center  mb-5 gap-3 text-[24px] font-bold">
+                <span><img src="./assets/img/resume-icon-2.png" alt="resume-icon-1"></span>
+                <h3> Work History</h3>
+              </div>
+              <div class="flex gap-5 ">
+                <img src="./assets/img/resume-line-img.png" alt="resume-line-img">
+                <!-- Work content  -->
+                <div class="work-content">
+
+                  <div class="work-content-details-1">
+                    <div class="mt-3">
+                      <span
+                        class=" text-[14px] font-bold outline-2 rounded-sm py-1 px-2 outline-[#454948]">2016-2022</span>
+                    </div>
+                    <div class="mt-5 border border-[#454948] bg-secondary rounded-[10px] w-full p-5">
+                      <h4 class="text-accent text-[18px] font-bold">UI/UX design</h4>
+                      <p class="text-[#8F8F8F] text-[12px] font-light  border-b pb-3 border-[#454948]">Web site design
+                      </p>
+                      <p class="pt-4 pb-1 text-[16px] ">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab aut
+                        commodi earum <br>
+                        eligendi ipsum, laborum maiores mollitia, optio quam quis rerum totam voluptas.</p>
+                    </div>
+                  </div>
+
+                  <div class="work-content-details-2 mt-10">
+                    <div class="mt-3">
+                      <span
+                        class=" text-[14px] font-bold outline-2 rounded-sm py-1 px-2 outline-[#454948]">2012-2016</span>
+                    </div>
+                    <div class="mt-5 border border-[#454948] bg-secondary rounded-[10px] w-full p-5">
+                      <h4 class="text-accent text-[18px] font-bold">Junior Web designers</h4>
+                      <p class="text-[#8F8F8F] text-[12px] font-light  border-b pb-3 border-[#454948]">Product designer
+                      </p>
+                      <p class="pt-4 pb-1 text-[16px] ">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab aut
+                        commodi earum <br>
+                        eligendi ipsum, laborum maiores mollitia, optio quam quis rerum totam voluptas.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills section -->
+
+    <section id="skills" class="sakills-section pt-8 md:pt-20">
+      <div class="w-9/12 mx-auto">
+        <div class="grid grid-cols-12 gap-0 w-full">
+          <div class="md:col-span-4"></div>
+          <div class="col-span-12 md:col-span-8">
+            <h2 class="text-[48px] font-bold">Skills</h2>
+            <!-- Skills progress -->
+            <div class="mt-6">
+              <div class="skill" data-percent="95">
+                <div class="flex justify-between mb-1">
+                  <span class="font-medium text-[24px] pb-2">UI/UX Design</span>
+                  <span class="percent font-semibold text-accent">0%</span>
+                </div>
+
+                <div class="w-full bg-[#5a401d] rounded-full h-4 overflow-hidden">
+                  <div class="bar h-full bg-gradient-primary rounded-full w-0"></div>
+                </div>
+              </div>
+
+              <div class="skill mt-7 " data-percent="90">
+                <div class="flex justify-between mb-1">
+                  <span class="font-medium text-[24px] pb-2">Photography</span>
+                  <span class="percent font-semibold text-accent">0%</span>
+                </div>
+
+                <div class="w-full bg-[#5a401d] rounded-full h-4 overflow-hidden">
+                  <div class="bar h-full bg-gradient-primary rounded-full w-0"></div>
+                </div>
+              </div>
+
+              <div class="skill mt-7 " data-percent="80">
+                <div class="flex justify-between mb-1">
+                  <span class="font-medium text-[24px] pb-2">Creativity</span>
+                  <span class="percent font-semibold text-accent">0%</span>
+                </div>
+
+                <div class="w-full bg-[#5a401d] rounded-full h-4 overflow-hidden">
+                  <div class="bar h-full bg-gradient-primary rounded-full w-0"></div>
+                </div>
+              </div>
+
+              <div class="skill mt-7 " data-percent="95">
+                <div class="flex justify-between mb-1">
+                  <span class="font-medium text-[24px] pb-2">Team Work</span>
+                  <span class="percent font-semibold text-accent">0%</span>
+                </div>
+
+                <div class="w-full bg-[#5a401d] rounded-full h-4 overflow-hidden">
+                  <div class="bar h-full bg-gradient-primary rounded-full w-0"></div>
+                </div>
+              </div>
+
+              <div class="skill mt-7 " data-percent="95">
+                <div class="flex justify-between mb-1">
+                  <span class="font-medium text-[24px] pb-2">Web Design</span>
+                  <span class="percent font-semibold text-accent">0%</span>
+                </div>
+
+                <div class="w-full bg-[#5a401d] rounded-full h-4 overflow-hidden">
+                  <div class="bar h-full bg-gradient-primary rounded-full w-0"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio section -->
+
+    <section class="portfolio-section pt-8 md:pt-20" id="portfolio">
+      <div class="w-9/12 mx-auto">
+        <div class="grid grid-cols-12 gap-0 w-full">
+          <div class="md:col-span-4"></div>
+          <div class="col-span-12 md:col-span-8">
+            <h2 class="text-[48px] font-bold">Portfolio</h2>
+            <!-- Portfolio menu -->
+            <div class="bg-black mb-8 py-6 px-8 mt-8 shadow-[0_0_35px_10px_rgba(255,255,255,0.2)] rounded-[10px]">
+              <ul class="flex flex-col md:flex-row items-center gap-14  portfolio-menu">
+                <li class="text-[16px] font-light portfolio-active">All</li>
+                <li class="text-[16px]">Graphic Design</li>
+                <li class="text-[16px]">Mobile App</li>
+                <li class="text-[16px]">Photography</li>
+                <li class="text-[16px]">UI/UX Design</li>
+              </ul>
+            </div>
+            <!-- Portfolio items grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 portfolio-items">
+              <!-- Portfolio item 1 -->
+              <div class="portfolio-item group relative w-full h-full overflow-hidden rounded-xl cursor-pointer">
+                <img src="./assets/img/portfolio-img-1.png" alt="Portfolio Image 1"
+                  class=" l object-cover transition-transform duration-500 group-hover:scale-110  w-full h-auto rounded-lg">
+                <!-- img overlay -->
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300">
+                </div>
+                <!-- overlay-text  -->
+                <div
+                  class="absolute inset-0 flex flex-col items-center justify-center text-white opacity-0 group-hover:opacity-100 transition duration-300">
+
+                  <h3 class="text-[20px] font-bold translate-y-5 group-hover:translate-y-0 transition duration-300">
+                    Figma Mockup
+                  </h3>
+
+                  <p
+                    class="text-[16px] text-[#AFAFAF] mt-2 translate-y-5 group-hover:translate-y-0 transition duration-500">
+                    Figma mockup PSD editable
+                  </p>
+                </div>
+              </div>
+              <!-- Portfolio item 2 -->
+              <div class="portfolio-item group relative w-full h-full overflow-hidden rounded-xl cursor-pointer">
+                <img src="./assets/img/portfolio-img-2.png" alt="Portfolio Image 2"
+                  class="l object-cover transition-transform duration-500 group-hover:scale-110  w-full h-auto rounded-lg">
+              </div>
+              <!-- Portfolio item 3 -->
+              <div class="portfolio-item group relative w-full h-full overflow-hidden rounded-xl cursor-pointer">
+                <img src="./assets/img/portfolio-img-3.png" alt="Portfolio Image 3"
+                  class="l object-cover transition-transform duration-500 group-hover:scale-110  w-full h-auto rounded-lg">
+              </div>
+              <!-- Portfolio item 4 -->
+              <div class="portfolio-item group relative w-full h-full overflow-hidden rounded-xl cursor-pointer">
+                <img src="./assets/img/portfolio-img-4.png" alt="Portfolio Image 4"
+                  class="l object-cover transition-transform duration-500 group-hover:scale-110  w-full h-auto rounded-lg">
+              </div>
+              <!-- Portfolio item 5 -->
+              <div class="portfolio-item group relative w-full h-full overflow-hidden rounded-xl cursor-pointer">
+                <img src="./assets/img/portfolio-img-5.png" alt="Portfolio Image 5"
+                  class="l object-cover transition-transform duration-500 group-hover:scale-110  w-full h-auto rounded-lg">
+              </div>
+              <!-- Portfolio item 6 -->
+              <div class="portfolio-item group relative w-full h-full overflow-hidden rounded-xl cursor-pointer">
+                <img src="./assets/img/portfolio-img-6.png" alt="Portfolio Image 6"
+                  class="l object-cover transition-transform duration-500 group-hover:scale-110  w-full h-auto rounded-lg">
+              </div>
+              <!-- Portfolio item 7 -->
+              <div class="portfolio-item group relative w-full h-full overflow-hidden rounded-xl cursor-pointer">
+                <img src="./assets/img/portfolio-img-7.png" alt="Portfolio Image 6"
+                  class="l object-cover transition-transform duration-500 group-hover:scale-110  w-full h-auto rounded-lg">
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- Blog section -->
+
+    <section class=" Blog-section pt-8 md:pt-20">
+      <div class="w-9/12 mx-auto">
+        <div class="grid grid-cols-12 gap-0 w-full">
+          <div class="md:col-span-4"></div>
+          <div class="col-span-12 md:col-span-8">
+            <h2 class="text-[48px] pb-10 font-bold">Blog</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 blog-items">
+              <!-- blog item 1 -->
+              <div class="blog-item    overflow-hidden">
+                <a href="#"><img src="./assets/img/blog-img-1.png" alt="Blog Image 1"
+                    class="w-full h-auto object-cover transition-transform duration-500 hover:scale-105" />
+                </a>
+                <div class="p-8 bg-black">
+                  <a href="#">
+                    <p class="text-[#747474] mt-2 text-[12px]">Photography | 28 Apr 2022</p>
+                  </a>
+                  <a href="#">
+                    <h3 class="text-[18px] hover:text-accent font-bold mb-3">The artist vocation is to send light <br>
+                      into the human heart.</h3>
+                  </a>
+                  <a href="#">
+                    <p class="text-[16px] text-[#979797] mb-1">Lorem Ipsum is simply dummy text the <br>
+                      printing typesetting industry. Lorem <br>
+                      Ipsum has been...</p>
+                  </a>
+                  <div class="flex items-center gap-4 my-10 justify-center">
+                    <div class="w-full max-w-5 h-0.5 bg-accent"></div>
+                    <span class="text-lg font-semibold whitespace-nowrap">
+                      Posted By Daryl Smith
+                    </span>
+                    <div class="w-full max-w-5 h-0.5 bg-accent"></div>
+                  </div>
+                </div>
+              </div>
+              <!-- blog item 2 -->
+              <div class="blog-item    overflow-hidden">
+                <a href="#"><img src="./assets/img/blog-img-2.png" alt="Blog Image 2"
+                    class="w-full h-auto object-cover transition-transform duration-500 hover:scale-105" />
+                </a>
+                <div class="p-8 bg-black">
+                  <a href="#">
+                    <p class="text-[#747474] mt-2 text-[12px]">Adventure | 28 Apr 2022</p>
+                  </a>
+                  <a href="#">
+                    <h3 class="text-[18px] hover:text-accent font-bold mb-3">The mission of art is to represent <br>
+                      nature not to imitate her.</h3>
+                  </a>
+                  <a href="#">
+                    <p class="text-[16px] text-[#979797] mb-1">Lorem Ipsum is simply dummy text the <br>
+                      printing typesetting industry. Lorem <br>
+                      Ipsum has been...</p>
+                  </a>
+                  <div class="flex items-center gap-4 my-10 justify-center">
+                    <div class="w-full max-w-5 h-0.5 bg-accent"></div>
+                    <span class="text-lg font-semibold whitespace-nowrap">
+                      Posted By Daryl Smith
+                    </span>
+                    <div class="w-full max-w-5 h-0.5 bg-accent"></div>
+                  </div>
+                </div>
+              </div>
+              <!-- blog item 3 -->
+              <div class="blog-item    overflow-hidden">
+                <a href="#"><img src="./assets/img/blog-img-3.png" alt="Blog Image 3"
+                    class="w-full h-auto object-cover transition-transform duration-500 hover:scale-105" />
+                </a>
+                <div class="p-8 bg-black">
+                  <a href="#">
+                    <p class="text-[#747474] mt-2 text-[12px]">Graphic design | 28 Apr 2022</p>
+                  </a>
+                  <a href="#">
+                    <h3 class="text-[18px] hover:text-accent font-bold mb-3">There are countless versions of <br>
+                      lorem ipsum, the most famous.</h3>
+                  </a>
+                  <a href="#">
+                    <p class="text-[16px] text-[#979797] mb-1">Lorem Ipsum is simply dummy text the <br>
+                      printing typesetting industry. Lorem <br>
+                      Ipsum has been...</p>
+                  </a>
+                  <div class="flex items-center gap-4 my-10 justify-center">
+                    <div class="w-full max-w-5 h-0.5 bg-accent"></div>
+                    <span class="text-lg font-semibold whitespace-nowrap">
+                      Posted By Daryl Smith
+                    </span>
+                    <div class="w-full max-w-5 h-0.5 bg-accent"></div>
+                  </div>
+                </div>
+              </div>
+              <!-- blog item 4 -->
+              <div class="blog-item    overflow-hidden">
+                <a href="#"><img src="./assets/img/blog-img-4.png" alt="Blog Image 4"
+                    class="w-full h-auto object-cover transition-transform duration-500 hover:scale-105" />
+                </a>
+                <div class="p-8 bg-black">
+                  <a href="#">
+                    <p class="text-[#747474] mt-2 text-[12px]">Travel | 28 Apr 2022</p>
+                  </a>
+                  <a href="#">
+                    <h3 class="text-[18px] hover:text-accent font-bold mb-3">The principles of true art is not to <br>
+                      portray, but to evoke.</h3>
+                  </a>
+                  <a href="#">
+                    <p class="text-[16px] text-[#979797] mb-1">Lorem Ipsum is simply dummy text the <br>
+                      printing typesetting industry. Lorem <br>
+                      Ipsum has been...</p>
+                  </a>
+                  <div class="flex items-center gap-4 my-10 justify-center">
+                    <div class="w-full max-w-5 h-0.5 bg-accent"></div>
+                    <span class="text-lg font-semibold whitespace-nowrap">
+                      Posted By Daryl Smith
+                    </span>
+                    <div class="w-full max-w-5 h-0.5 bg-accent"></div>
+                  </div>
+                </div>
+              </div>
+              <!-- blog item 5 -->
+              <div class="blog-item    overflow-hidden">
+                <a href="#"><img src="./assets/img/blog-img-5.png" alt="Blog Image 5"
+                    class="w-full h-auto object-cover transition-transform duration-500 hover:scale-105" />
+                </a>
+                <div class="p-8 bg-black">
+                  <a href="#">
+                    <p class="text-[#747474] mt-2 text-[12px]">Design | 28 Apr 2022</p>
+                  </a>
+                  <a href="#">
+                    <h3 class="text-[18px] hover:text-accent font-bold mb-3">UI Interactions of the week.</h3>
+                  </a>
+                  <a href="#">
+                    <p class="text-[16px] text-[#979797] mb-1">Lorem Ipsum is simply dummy text the <br>
+                      printing typesetting industry. Lorem <br>
+                      Ipsum has been...</p>
+                  </a>
+                  <div class="flex items-center gap-4 my-10 justify-center">
+                    <div class="w-full max-w-5 h-0.5 bg-accent"></div>
+                    <span class="text-lg font-semibold whitespace-nowrap">
+                      Posted By Daryl Smith
+                    </span>
+                    <div class="w-full max-w-5 h-0.5 bg-accent"></div>
+                  </div>
+                </div>
+              </div>
+              <!-- blog item 6 -->
+              <div class="blog-item    overflow-hidden">
+                <a href="#"><img src="./assets/img/blog-img-6.png" alt="Blog Image 6"
+                    class="w-full h-auto object-cover transition-transform duration-500 hover:scale-105" />
+                </a>
+                <div class="p-8 bg-black">
+                  <a href="#">
+                    <p class="text-[#747474] mt-2 text-[12px]">Travel | 28 Apr 2022</p>
+                  </a>
+                  <a href="#">
+                    <h3 class="text-[18px] hover:text-accent font-bold mb-3">Party Jokes Startling But <br>
+                      Unnecessary</h3>
+                  </a>
+                  <a href="#">
+                    <p class="text-[16px] text-[#979797] mb-1">Lorem Ipsum is simply dummy text the <br>
+                      printing typesetting industry. Lorem <br>
+                      Ipsum has been...</p>
+                  </a>
+                  <div class="flex items-center gap-4 my-10 justify-center">
+                    <div class="w-full max-w-5 h-0.5 bg-accent"></div>
+                    <span class="text-lg font-semibold whitespace-nowrap">
+                      Posted By Daryl Smith
+                    </span>
+                    <div class="w-full max-w-5 h-0.5 bg-accent"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- Pricing section -->
+
+    <section class="Pricing-section pt-8  md:pt-20">
+      <div class="w-9/12 mx-auto">
+        <div class="grid grid-cols-12 gap-0 w-full">
+          <div class="md:col-span-4"></div>
+          <div class="col-span-12 md:col-span-8">
+            <h2 class="text-[48px] pb-10 font-bold">Pricing</h2>
+            <div class="  rounded-xl grid grid-cols-1 md:grid-cols-2 gap-6 pricing-items">
+              <!-- Pricing item 1 -->
+              <div>
+                <div
+                  class=" relative bg-black  text-left pricing-item hover:shadow-[0_0_25px_5px_rgba(255,255,255,0.2)] transition-shadow duration-300">
+                  <span
+                    class=" absolute bg-[#493615] top-10 py-3 px-5  rounded-r-full  text-[24px] font-bold  overflow-hidden">Intro</span>
+                  <div class="pt-30 p-8">
+                    <h4><span class="text-[40px] font-bold">$29</span> <span class="text-[18px]">/ month</span></h4>
+                    <div class=" bg-secondary mt-8 mb-8 py-5">
+                      <ul class="flex flex-col gap-4 mt-4 pl-5">
+                        <li><span class="text-[16px] ">Basic Features</span></li>
+                        <li><span class="text-[16px] ">Front-end Code</span></li>
+                        <li><span class="text-[16px] ">Back-end Development</span></li>
+                        <li><span class="text-[16px] text-[#979797] line-through">Search Engine Optimization</span></li>
+                        <li><span class="text-[16px] text-[#979797] line-through">Awesome Support</span></li>
+                        <li><span class="text-[16px] text-[#979797] line-through">Responsive site</span></li>
+                        <li><span class="text-[16px] text-[#979797] line-through">Easy in use</span></li>
+                        <li><span class="text-[16px] text-[#979797] line-through">Useful site</span></li>
+                        <li><span class="text-[16px] text-[#979797] line-through">Speedy web</span></li>
+                      </ul>
+                    </div>
+                    <button
+                      class="gradient-btn mt-1 px-6 py-3 rounded-lg  font-semibold text-[16px] text-[#F89222] border border-[#F89222] transition-all duration-300">
+                      Get Started
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- Pricing item 2 -->
+              <div>
+                <div
+                  class=" relative bg-black  text-left pricing-item hover:shadow-[0_0_25px_5px_rgba(255,255,255,0.2)] transition-shadow duration-300">
+                  <span
+                    class=" absolute bg-[#493615] top-10 py-3 px-5  rounded-r-full  text-[24px] font-bold  overflow-hidden">Base</span>
+                  <div class="pt-30 p-8">
+                    <h4><span class="text-[40px] font-bold">$49</span> <span class="text-[18px]">/ month</span></h4>
+                    <div class=" bg-secondary mt-8 mb-8 py-5">
+                      <ul class="flex flex-col gap-4 mt-4 pl-5">
+                        <li><span class="text-[16px] ">Basic Features</span></li>
+                        <li><span class="text-[16px] ">Front-end Code</span></li>
+                        <li><span class="text-[16px] ">Back-end Development</span></li>
+                        <li><span class="text-[16px] text-white ">Search Engine Optimization</span></li>
+                        <li><span class="text-[16px] text-[#979797] line-through">Awesome Support</span></li>
+                        <li><span class="text-[16px] text-white ">Responsive site</span></li>
+                        <li><span class="text-[16px] text-[#979797] line-through">Easy in use</span></li>
+                        <li><span class="text-[16px] text-[#979797] line-through">Useful site</span></li>
+                        <li><span class="text-[16px] text-[#979797] line-through">Speedy web</span></li>
+                      </ul>
+                    </div>
+                    <button
+                      class="gradient-btn mt-1 px-6 py-3 rounded-lg  font-semibold text-[16px] text-[#F89222] border border-[#F89222] transition-all duration-300">
+                      Get Started
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- Pricing item 3 -->
+              <div>
+                <div
+                  class=" relative bg-black  text-left pricing-item hover:shadow-[0_0_25px_5px_rgba(255,255,255,0.2)] transition-shadow duration-300">
+                  <span
+                    class=" absolute bg-[#493615] top-10 py-3 px-5  rounded-r-full  text-[24px] font-bold  overflow-hidden">Popular</span>
+                  <div class="pt-30 p-8">
+                    <h4><span class="text-[40px] font-bold">$99</span> <span class="text-[18px]">/ month</span></h4>
+                    <div class=" bg-secondary mt-8 mb-8 py-5">
+                      <ul class="flex flex-col gap-4 mt-4 pl-5">
+                        <li><span class="text-[16px] ">Basic Features</span></li>
+                        <li><span class="text-[16px] ">Front-end Code</span></li>
+                        <li><span class="text-[16px] ">Back-end Development</span></li>
+                        <li><span class="text-[16px] ">Search Engine Optimization</span></li>
+                        <li><span class="text-[16px] ">Awesome Support</span></li>
+                        <li><span class="text-[16px] ">Responsive site</span></li>
+                        <li><span class="text-[16px] text-[#979797] line-through">Easy in use</span></li>
+                        <li><span class="text-[16px] text-[#979797] line-through">Useful site</span></li>
+                        <li><span class="text-[16px] text-[#979797] line-through">Speedy web</span></li>
+                      </ul>
+                    </div>
+                    <button
+                      class="gradient-btn mt-1 px-6 py-3 rounded-lg  font-semibold text-[16px] text-[#F89222] border border-[#F89222] transition-all duration-300">
+                      Get Started
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- Pricing item 1 -->
+              <div>
+                <div
+                  class=" relative bg-black  text-left pricing-item hover:shadow-[0_0_25px_5px_rgba(255,255,255,0.2)] transition-shadow duration-300">
+                  <span
+                    class=" absolute bg-[#493615] top-10 py-3 px-5  rounded-r-full  text-[24px] font-bold  overflow-hidden">Intro</span>
+                  <div class="pt-30 p-8">
+                    <h4><span class="text-[40px] font-bold">$29</span> <span class="text-[18px]">/ month</span></h4>
+                    <div class=" bg-secondary mt-8 mb-8 py-5">
+                      <ul class="flex flex-col gap-4 mt-4 pl-5">
+                        <li><span class="text-[16px] ">Basic Features</span></li>
+                        <li><span class="text-[16px] ">Front-end Code</span></li>
+                        <li><span class="text-[16px] ">Back-end Development</span></li>
+                        <li><span class="text-[16px] ">Search Engine Optimization</span></li>
+                        <li><span class="text-[16px] ">Awesome Support</span></li>
+                        <li><span class="text-[16px] ">Responsive site</span></li>
+                        <li><span class="text-[16px] ">Easy in use</span></li>
+                        <li><span class="text-[16px] ">Useful site</span></li>
+                        <li><span class="text-[16px] ">Speedy web</span></li>
+                      </ul>
+                    </div>
+                    <button
+                      class="gradient-btn mt-1 px-6 py-3 rounded-lg  font-semibold text-[16px] text-[#F89222] border border-[#F89222] transition-all duration-300">
+                      Get Started
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+
+    <section class="contact-section pt-8 md:pt-20 pb-20" id="contact">
+      <div class="w-9/12 mx-auto">
+        <div class="grid grid-cols-12 gap-0 w-full">
+          <div class="md:col-span-4"></div>
+          <div class="col-span-12 md:col-span-8">
+            <h2 class="text-[48px] pb-10 font-bold">Contact </h2>
+            <div class="contact-form">
+              <form action="#" class=" grid grid-cols-12 gap-6">
+                <!-- First Name -->
+                <div class="col-span-12 md:col-span-6 flex flex-col gap-4">
+                  <label class="text-[20px] font-bold" for="name">Fast name*</label>
+                  <input type="text" id="name"
+                    class="bg-secondary p-4 rounded-lg border border-[#4a2f0e] text-[16px] font-light" required>
+                </div>
+                <!-- Last Name -->
+                <div class="col-span-12 md:col-span-6 flex flex-col gap-4">
+                  <label class="text-[20px] font-bold" for="last-name">Last name*</label>
+                  <input type="text" id="last-name"
+                    class="bg-secondary p-4 border border-[#4a2f0e] rounded-lg text-[16px] font-light" required>
+                </div>
+                <!-- Email -->
+                <div class="col-span-12 md:col-span-6 flex flex-col gap-4">
+                  <label class="text-[20px] font-bold" for="email">Email*</label>
+                  <input type="email" id="email"
+                    class="bg-secondary border border-[#4a2f0e] p-4 rounded-lg text-[16px] font-light" required>
+                </div>
+                <!-- Last Name -->
+                <div class="col-span-12 md:col-span-6 flex flex-col gap-4">
+                  <label class="text-[20px] font-bold" for="number">Phone*</label>
+                  <input type="number" id="number"
+                    class="bg-secondary border border-[#4a2f0e] p-4 rounded-lg text-[16px] font-light" required>
+                </div>
+                <div class="col-span-12 flex flex-col gap-4">
+                  <label class="text-[20px] font-bold" for="number">Message*</label>
+                  <textarea rows="5"
+                    class="bg-secondary p-4 border border-[#4a2f0e] rounded-lg text-[16px] font-light resize-none"
+                    required></textarea>
+                </div>
+                <button type="submit"
+                  class="gradient-fill-btn col-span-12 w-full px-6 py-3 rounded-lg font-semibold text-[16px] text-white transition-all duration-300 ">
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+  <!-- Js file here  -->
+  <script src="./src/js/main.js"></script>
+</body>
+
+</html>
